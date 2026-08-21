@@ -1,5 +1,6 @@
 import json
 import os
+import sys
 from typing import List, Optional
 
 
@@ -47,7 +48,15 @@ class Config:
         self.config = self._load_config()
 
     def _get_default_config_path(self) -> str:
-        config_dir = os.path.dirname(os.path.abspath(__file__))
+        if getattr(sys, "frozen", False):
+            # 打包成 onefile exe 时，__file__ 指向 PyInstaller 的临时解包目录
+            # _MEIPASS（退出即删），写进去的配置会丢失。改用 %APPDATA%\CherryPickTool
+            # 持久化；APPDATA 不存在时回退到用户主目录。
+            appdata = os.environ.get("APPDATA") or os.path.expanduser("~")
+            config_dir = os.path.join(appdata, "CherryPickTool")
+        else:
+            # 开发模式：配置文件放在项目根目录，紧挨本脚本。
+            config_dir = os.path.dirname(os.path.abspath(__file__))
         return os.path.join(config_dir, "config.json")
 
     def _load_config(self) -> dict:

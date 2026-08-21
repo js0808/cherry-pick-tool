@@ -1,8 +1,8 @@
 {
-  "default_repo": "E:/WareHouse/MOM/branch1/gotion-mom",
+  "default_repo": "E:/WareHouse/MOM/branch2/gotion-mom",
   "recent_repos": [
-    "E:/WareHouse/MOM/branch1/gotion-mom",
     "E:/WareHouse/MOM/branch2/gotion-mom",
+    "E:/WareHouse/MOM/branch1/gotion-mom",
     "E:/WareHouse/MOM/branch1",
     "E:\\WareHouse\\MOM\\branch1\\gotion-mom"
   ],
@@ -26,36 +26,31 @@
     "master-release-tc2-N46-new",
     "master-release-tc2-L300",
     "master-release-tcu-17",
-    "master-release-wh1"
+    "master-release-wh1",
+    "master-release-bt",
+    "master-release-nj6"
   ],
   "remote": "origin",
   "commit_count": 10,
   "max_recent_repos": 10,
-  "last_source_branch": "feature/wujianshu/xz1-gateway",
+  "last_source_branch": "master-release-xz2-chenchen-20260708",
   "last_target_branches": [
-    "master-release-xz2",
-    "master-release-xz200",
-    "master-release-cz2",
-    "master-release-cz1",
-    "master-release-cz3",
-    "master-release-xz1u",
-    "master-release-lz3c7b",
-    "master-release-yc3-jdk17",
-    "master-release-jz2",
-    "master-release-lz3c6b",
-    "master-release-nj1",
-    "master-release-tcu-17",
     "master-release-jz3",
-    "master-release-yc2-jdk17",
-    "master-release-ts5",
-    "master-release-lz",
-    "master-release-tc2-L300",
+    "master-release-tcu-17",
+    "master-release-xz200",
     "master-release-wh1",
-    "master-release-tc2-N46-new",
-    "master-release-xz1"
+    "master-release-lz3c6b",
+    "master-release-lz3c7b",
+    "master-release-cz2",
+    "master-release-lz",
+    "master-release-yc3-jdk17",
+    "master-release-nj6",
+    "master-release-cz1",
+    "master-release-tc2-L300",
+    "master-release-jz2"
   ],
   "last_selected_commits": [
-    "2790f26ba5"
+    "97de118a37"
   ],
   "panel_left_ratio": 0.5,
   "theme": "github_dark"
